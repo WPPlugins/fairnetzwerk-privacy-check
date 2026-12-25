@@ -1,0 +1,157 @@
+[
+ {
+  "pattern": "/(^|\\.)(google-analytics\\.com|analytics\\.google\\.com)$/",
+  "name": "Google Analytics",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)googletagmanager\\.com$/",
+  "name": "Google Tag Manager",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(doubleclick\\.net|googlesyndication\\.com|googleadservices\\.com|adservice\\.google\\.[a-z.]+)$/",
+  "name": "Google Ads",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(facebook\\.net|connect\\.facebook\\.com)$/",
+  "name": "Facebook Pixel",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)hotjar\\.(com|io)$/",
+  "name": "Hotjar",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)clarity\\.ms$/",
+  "name": "Microsoft Clarity",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(bat\\.bing\\.com)$/",
+  "name": "Microsoft Ads",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(snap\\.licdn\\.com|px\\.ads\\.linkedin\\.com)$/",
+  "name": "LinkedIn Insight",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(analytics\\.tiktok\\.com)$/",
+  "name": "TikTok Pixel",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(ct\\.pinterest\\.com|s\\.pinimg\\.com)$/",
+  "name": "Pinterest",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(stats\\.wp\\.com|pixel\\.wp\\.com)$/",
+  "name": "Jetpack Stats",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)matomo\\.cloud$/",
+  "name": "Matomo Cloud",
+  "category": "tracking"
+ },
+ {
+  "pattern": "/(^|\\.)(youtube\\.com|youtube-nocookie\\.com|ytimg\\.com|googlevideo\\.com)$/",
+  "name": "YouTube",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(vimeo\\.com|vimeocdn\\.com)$/",
+  "name": "Vimeo",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(maps\\.googleapis\\.com|maps\\.gstatic\\.com|maps\\.google\\.[a-z.]+)$/",
+  "name": "Google Maps",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(google\\.com|gstatic\\.com|recaptcha\\.net)$/",
+  "name": "Google (reCAPTCHA or other)",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(twitter\\.com|x\\.com|twimg\\.com)$/",
+  "name": "X (Twitter)",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(instagram\\.com|cdninstagram\\.com)$/",
+  "name": "Instagram",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(facebook\\.com|fbcdn\\.net)$/",
+  "name": "Facebook",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(spotify\\.com|scdn\\.co)$/",
+  "name": "Spotify",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(soundcloud\\.com|sndcdn\\.com)$/",
+  "name": "SoundCloud",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(openstreetmap\\.org)$/",
+  "name": "OpenStreetMap",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)gravatar\\.com$/",
+  "name": "Gravatar",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(js\\.stripe\\.com|paypal\\.com|paypalobjects\\.com)$/",
+  "name": "Payment provider (Stripe/PayPal)",
+  "category": "embed"
+ },
+ {
+  "pattern": "/(^|\\.)(fonts\\.googleapis\\.com|fonts\\.gstatic\\.com)$/",
+  "name": "Google Fonts",
+  "category": "fonts"
+ },
+ {
+  "pattern": "/(^|\\.)(use\\.typekit\\.net|p\\.typekit\\.net)$/",
+  "name": "Adobe Fonts",
+  "category": "fonts"
+ },
+ {
+  "pattern": "/(^|\\.)(kit\\.fontawesome\\.com|use\\.fontawesome\\.com|ka-f\\.fontawesome\\.com)$/",
+  "name": "Font Awesome",
+  "category": "fonts"
+ },
+ {
+  "pattern": "/(^|\\.)fonts\\.bunny\\.net$/",
+  "name": "Bunny Fonts",
+  "category": "fonts"
+ },
+ {
+  "pattern": "/(^|\\.)s\\.w\\.org$/",
+  "name": "WordPress emoji",
+  "category": "cdn"
+ },
+ {
+  "pattern": "/(^|\\.)(cdn\\.jsdelivr\\.net|cdnjs\\.cloudflare\\.com|unpkg\\.com|ajax\\.googleapis\\.com|code\\.jquery\\.com|stackpath\\.bootstrapcdn\\.com|maxcdn\\.bootstrapcdn\\.com)$/",
+  "name": "Public CDN",
+  "category": "cdn"
+ },
+ {
+  "pattern": "/(^|\\.)i[0-9]\\.wp\\.com$/",
+  "name": "Jetpack image CDN",
+  "category": "cdn"
+ }
+]
